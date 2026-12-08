@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>Neon Orbit Dodge — 1-Tap APK Starter</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+  body { background: #050814; color: #e2e8f0; font-family: system-ui, sans-serif; overflow: hidden; touch-action: none; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hud { position: fixed; top: 18px; left: 18px; right: 18px; display: flex; justify-content: space-between; font-weight: 700; letter-spacing: .04em; pointer-events: none; }
+  .pill { background: rgba(15,23,42,.78); border: 1px solid rgba(56,189,248,.45); border-radius: 999px; padding: 8px 16px; color: #38bdf8; }
+</style>
+</head>
+<body>
+<div id="hud"><div class="pill" id="score">SCORE 0</div><div class="pill" id="best">BEST 0</div></div>
+<canvas id="c"></canvas>
+<script>
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+let W, H, px, py, tx, score = 0, best = +(localStorage.best || 0), alive = true, orbs = [], t = 0;
+function resize() { W = c.width = innerWidth; H = c.height = innerHeight; px = tx = W * .5; py = H * .78; }
+addEventListener('resize', resize); resize();
+addEventListener('pointermove', e => { tx = e.clientX; });
+addEventListener('pointerdown', e => { tx = e.clientX; if (!alive) { alive = true; score = 0; orbs = []; } });
+function loop() {
+  requestAnimationFrame(loop); t++;
+  ctx.fillStyle = 'rgba(5,8,20,0.24)'; ctx.fillRect(0, 0, W, H);
+  px += (tx - px) * 0.22;
+  if (alive && t % 16 === 0) orbs.push({ x: Math.random() * W, y: -24, r: 14 + Math.random() * 14, v: 4.5 + Math.min(8, score * 0.04) });
+  ctx.shadowBlur = 20; ctx.shadowColor = '#38bdf8';
+  ctx.fillStyle = alive ? '#38bdf8' : '#f43f5e';
+  ctx.beginPath(); ctx.arc(px, py, 18, 0, Math.PI * 2); ctx.fill();
+  ctx.shadowColor = '#a855f7'; ctx.fillStyle = '#c084fc';
+  for (let i = orbs.length - 1; i >= 0; i--) {
+    const o = orbs[i]; o.y += o.v;
+    ctx.beginPath(); ctx.arc(o.x, o.y, o.r, 0, Math.PI * 2); ctx.fill();
+    if (alive && Math.hypot(o.x - px, o.y - py) < o.r + 16) { alive = false; best = Math.max(best, score); localStorage.best = best; }
+    if (o.y > H + 40) { orbs.splice(i, 1); if (alive) score++; }
+  }
+  ctx.shadowBlur = 0;
+  document.getElementById('score').textContent = alive ? 'SCORE ' + score : 'TAP TO RESTART · ' + score;
+  document.getElementById('best').textContent = 'BEST ' + best;
+}
+loop();
+</script>
+</body>
+</html>

@@ -1,59 +1,78 @@
-# SuperCode Android Examples — Offline Mobile IDE Templates & Benchmarks
+<p align="center">
+  <img src="assets/supercode_banner_v3.png" alt="SuperCode IDE — Offline Code Editor, 120 FPS 3D Stage & 5-Engine APK Builder for Android" width="100%" />
+</p>
 
-[![Google Play](https://img.shields.io/badge/Google%20Play-4.9%E2%98%85%20SuperCode%20IDE-F5C451?style=for-the-badge&logo=google-play&logoColor=black)](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)
-[![Official Website](https://img.shields.io/badge/Official%20Docs-32%20Languages%20%C2%B7%2061%20Guides-38BDF8?style=for-the-badge)](https://supercodeide.app/)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-SuperCode%20IDE-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/supercode-ide)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
+# SuperCode Android Examples — 5-Engine Offline APK, 120 FPS 3D Stages & Full-Stack Mobile IDE Templates
 
-> **100% runnable, zero-root, offline-first code examples & large-file benchmarks** crafted for Android developers, computer science students, and mobile DevOps engineers using **[Code Editor: SuperCode IDE](https://supercodeide.app/)**.
+[![Google Play](https://img.shields.io/badge/Google%20Play-4.5%E2%98%85%2B%20SuperCode%20IDE-22C55E?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)
+[![Watch 1080p60 Demo](https://img.shields.io/badge/YouTube-1080p60%203D%20%26%20APK%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=oGt1NW4SQKQ)
+[![Official Website](https://img.shields.io/badge/Official%20Docs-32%20Languages-38BDF8?style=for-the-badge)](https://supercodeide.app/)
+[![License: MIT](https://img.shields.io/badge/Templates%20License-MIT-F59E0B?style=for-the-badge)](LICENSE)
+
+> **Build, run 120 FPS 3D graphics, and export real signed Android APKs 100% offline on ANY Android 8.0+ phone — no PC, no root, no 1 GB desktop bloat.**
 >
-> **中文简介**：精选一套可在安卓手机**完全离线、免 Root 直接编译运行**的多语言工程示例与 1GB 级大文件压测脚本，覆盖 Python（含离线 `.whl` 检查）、C17、C++20、Java 17、JavaScript ES2024、PHP 8.2 + PDO SQLite、SQLite 3.54（FTS5 / 窗口函数）、Lua 5.4 与 Linux Shell，配套 [SuperCode IDE 中文官方文档](https://supercodeide.app/zh/) 与 [工程深度专题](https://supercodeide.app/zh/articles/)。
+> Featuring **9 real 5-Language 120 FPS 3D Stage demos**, **5-Engine 1-Tap Offline APK starters** (Python 3.11, Kotlin 2.2, C++20 NDK, Java 17, HTML5/WebGL2), **1 GB large-file benchmarks**, and **BYOK AI Coding Copilot** workflows for **[Code Editor: SuperCode IDE](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)**.
+
+<p align="center">
+  <img src="assets/supercode_3d_apk_demo.gif" alt="SuperCode IDE 5-Language 120 FPS 3D Stage & 5-Engine Offline APK Demo" width="640" />
+</p>
 
 ---
 
-## Included Runnable Examples & Matching Guides
+## Why Developers & Students Use SuperCode IDE on Android
 
-| Folder | Language / Stack | What It Demonstrates | Official Deep-Dive Guide |
-| :--- | :--- | :--- | :--- |
-| [`01-python-offline/`](01-python-offline/) | **Python 3.11 / 3.12** | Offline environment check, `.whl` readiness, pure-Python + optional NumPy/Pandas analytics | [Python IDE & Offline PIP/.whl Guide](https://supercodeide.app/python-ide.html) · [PIP Manager](https://supercodeide.app/python-pip-manager.html) |
-| [`02-large-file-benchmark/`](02-large-file-benchmark/) | **GB Large Files** | Generates customizable 10 MB – 1 GB structured log files with seeded regex patterns to benchmark 120Hz disk pagination | [GB Large File Editor Guide](https://supercodeide.app/large-file-editor.html) · [1GB Paging Whitepaper](https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html) |
-| [`03-c17-and-cpp20/`](03-c17-and-cpp20/) | **GNU C17 & C++20** | Lock-free ring buffer & pointer lab (`c17_pointer_ringbuffer.c`) + modern C++20 `std::span` / STL algorithms (`cpp20_stl_algorithms.cpp`) | [C17 Compiler](https://supercodeide.app/c-compiler.html) · [C++20 Compiler](https://supercodeide.app/cpp-ide.html) |
-| [`04-java17-records-sqlite/`](04-java17-records-sqlite/) | **Java 17** | `record`, `sealed interface`, pattern matching, and multi-class workflow | [Java 17 IDE for Android](https://supercodeide.app/java-ide.html) |
-| [`05-web-php82-sqlite/`](05-web-php82-sqlite/) | **PHP 8.2 + PDO SQLite** | Zero-setup local dynamic PHP 8.2 + SQLite task board running on mobile localhost HTTP server | [Web, PHP & WASM Studio](https://supercodeide.app/web-ide.html) · [PHP PDO SQLite Guide](https://supercodeide.app/php-server-pdo-sqlite-android.html) |
-| [`06-sqlite354-analytics/`](06-sqlite354-analytics/) | **SQLite 3.54.1** | Window functions (`RANK()`, running totals), `FTS5` full-text search, and JSON aggregation | [SQL & SQLite Studio](https://supercodeide.app/sql-ide.html) · [SQL Analytics](https://supercodeide.app/sql-window-functions-fts5-json.html) |
-| [`07-lua54-and-shell/`](07-lua54-and-shell/) | **Lua 5.4 & Shell** | Metatables OOP + `<close>` resource guards + non-root Android `awk`/`sed`/`grep` log pipeline | [Lua 5.4 IDE](https://supercodeide.app/lua-ide.html) · [Linux Shell & Kotlin](https://supercodeide.app/shell-ide.html) |
-| [`08-javascript-es2024/`](08-javascript-es2024/) | **JavaScript ES2024** | Offline async pipelines, `Map` analytics, and JSON formatting | [JavaScript & Node Offline IDE](https://supercodeide.app/javascript-ide.html) |
+| Capability | **SuperCode IDE (Native Android)** | Heavy Desktop-Port / WebView IDEs |
+| :--- | :--- | :--- |
+| **Base Install Size & Startup** | **36 MB base · ~127 ms cold start** | 200+ MB download (~1 GB unpacked), slow cold boot |
+| **Device Compatibility** | **Android 8.0+ · 64-bit & 32-bit** (runs smoothly on budget phones) | Often Android 13+ & 64-bit ARM only |
+| **1-Tap Offline APK Export** | **5 Engines (Python · Kotlin · C++ NDK · Java 17 · HTML5)** | Not supported |
+| **Native 120 FPS 3D / GPU Graphics** | **5-Language GPU 3D Stage (9 built-in demos)** | Terminal-only / no native GPU stage |
+| **BYOK AI Coding Copilot** | **Direct BYOK: Gemini Free Tier · DeepSeek · OpenAI · Claude · OpenRouter · Local Ollama** | Varies / extension setup required |
+| **1 GB+ Large Log / CSV Files** | **120Hz Disk Pagination (42 MB flat heap · 34 encodings)** | WebView OOM freezes on >30 MB files |
+| **Native UI Languages** | **32 Languages** (incl. Hindi, Indonesian, Arabic, Vietnamese, Bengali, Portuguese, Russian, Japanese, Korean) | Typically 10–13 languages |
 
 ---
 
-## Quick Start on Android (No Root, Works in Airplane Mode)
+## Included Runnable Templates & Benchmarks (Clone & Run Offline!)
 
-1. Install **[Code Editor: SuperCode IDE on Google Play](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)** (Android 8.0+).
-2. Clone this repository directly inside SuperCode's built-in **[Visual Git Client](https://supercodeide.app/git-client.html)**:
+| Folder | Stack | What You Can Build & Run Offline |
+| :--- | :--- | :--- |
+| [**`09-3d-stage-5-languages/`**](09-3d-stage-5-languages/) | **Python · Kotlin · C++ · Java · WebGL2** | **9 real 120 FPS GPU 3D Stage demos** (4D Tesseract, Raymarchers, OpenGL ES 3.0, Coroutine Galaxy, Synthwave WebGL2) — all exportable to APK! |
+| [**`10-offline-apk-5-engines/`**](10-offline-apk-5-engines/) | **5-Engine APK Hub** | **5 starter apps** ready for 1-Tap Offline Signed APK Export (touch HTML5 arcade game, Python 3.11, Kotlin 2.2, C++20 NDK, Java 17) |
+| [`01-python-offline/`](01-python-offline/) | **Python 3.11 / 3.12** | Offline environment check, `.whl` PIP pack verification, pure-Python & NumPy/Pandas analytics |
+| [`02-large-file-benchmark/`](02-large-file-benchmark/) | **GB Large Files** | Generates 10 MB – 1 GB structured logs with seeded regex targets to test 120Hz disk pagination |
+| [`03-c17-and-cpp20/`](03-c17-and-cpp20/) | **GNU C17 & C++20** | Lock-free ring buffer (`c17_pointer_ringbuffer.c`) & modern C++20 STL (`cpp20_stl_algorithms.cpp`) |
+| [`04-java17-records-sqlite/`](04-java17-records-sqlite/) | **Java 17** | `record`, `sealed interface`, pattern matching, and multi-class compilation |
+| [`05-web-php82-sqlite/`](05-web-php82-sqlite/) | **PHP 8.2 + PDO SQLite** | Zero-setup local dynamic PHP 8.2 + SQLite web app on mobile localhost HTTP server |
+| [`06-sqlite354-analytics/`](06-sqlite354-analytics/) | **SQLite 3.54.1** | Window functions (`RANK()`, running totals), `FTS5` full-text search & JSON aggregation |
+| [`07-lua54-and-shell/`](07-lua54-and-shell/) | **Lua 5.4 & Shell** | Metatables OOP + `<close>` guards + non-root Android `awk`/`sed`/`grep` pipeline |
+| [`08-javascript-es2024/`](08-javascript-es2024/) | **JavaScript ES2024** | Offline async pipelines, `Map` analytics, and JSON formatting |
+
+---
+
+## Quick Start in 30 Seconds (Works in Airplane Mode)
+
+1. Install **[Code Editor: SuperCode IDE on Google Play](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)** (36 MB base · Android 8.0+).
+2. Clone this repo directly inside SuperCode's built-in **Visual Git Client**:
    ```text
    https://github.com/supercode-ide/supercode-android-examples.git
    ```
-3. Open any file (`.py`, `.c`, `.cpp`, `.java`, `.php`, `.sql`, `.lua`, `.sh`, `.js`) and tap **Run** — zero cloud login required.
+3. Open any file under `09-3d-stage-5-languages/` or `10-offline-apk-5-engines/`, tap **Run** to see 120 FPS native output, or tap **Menu → Export APK** to build & install your own standalone Android app right on your phone!
+4. Optional: Tap **AI** on the toolbar to connect your free **Google Gemini API key** (or DeepSeek, OpenAI, Claude, OpenRouter, or local Ollama) with hardware-encrypted BYOK storage!
 
 ---
 
-## Full Documentation, Whitepapers & DevOps Guides (32 Languages)
+## Official Guides & Community Links (32 Languages)
 
+- **Official Website & 32-Language Docs**: https://supercodeide.app/
 - **Smart Code Editor (Offline WASM AST + 70+ Languages)**: https://supercodeide.app/code-editor.html
-- **Engineering Articles & Benchmarks Hub**: https://supercodeide.app/articles/
-- **Visual Git Client (Time Machine Diffs & Conflict Resolver)**: https://supercodeide.app/git-client.html
-- **SFTP / FTPS (TLS 1.3) / FTP Remote Workspace**: https://supercodeide.app/sftp-client.html
-- **AI Search / LLM Corpus (`llms.txt` & `llms-full.txt`)**: https://supercodeide.app/llms.txt · https://supercodeide.app/llms-full.txt
-- **XDA Developers Community Thread**: https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/
-- **简体中文文档**: https://supercodeide.app/zh/ · **Русский**: https://supercodeide.app/ru/ · **Español**: https://supercodeide.app/es/ · **Português**: https://supercodeide.app/pt/ · **日本語**: https://supercodeide.app/ja/
-
----
-
-## Phoenix Global Studios Ecosystem
-
-- **[Code Editor: SuperCode IDE](https://supercodeide.app/)** — Offline Android Code Editor & Full-Stack Mobile IDE ([Google Play](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor) · [YouTube Demo](https://www.youtube.com/watch?v=C4AcQIV2sk4))
-- **[FM Radio: HiFi Radio AM FM](https://hifiradio.app/)** — Live Bilingual Radio Captions & 32-Band HiFi DSP Audio Studio ([Google Play](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio))
+- **Python Offline IDE & PIP Manager**: https://supercodeide.app/python-ide.html
+- **GB Large File Editor Whitepaper**: https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html
+- **Visual Git Client & SFTP/FTPS Remote Workspace**: https://supercodeide.app/git-client.html · https://supercodeide.app/sftp-client.html
+- **YouTube Official 1080p60 Demo**: https://www.youtube.com/watch?v=oGt1NW4SQKQ
+- **XDA Developers Thread**: https://xdaforums.com/t/app-8-0-supercode-ide-offline-python-3-12-c-c-20-java-17-php-8-2-sqlite-ide-1gb-file-editor-visual-git.4811603/
+- **Localized Docs**: [中文](https://supercodeide.app/zh/) · [हिन्दी](https://supercodeide.app/hi/) · [Bahasa Indonesia](https://supercodeide.app/id/) · [Português](https://supercodeide.app/pt/) · [Español](https://supercodeide.app/es/) · [Русский](https://supercodeide.app/ru/) · [日本語](https://supercodeide.app/ja/) · [한국어](https://supercodeide.app/ko/) · [العربية](https://supercodeide.app/ar/) · [Tiếng Việt](https://supercodeide.app/vi/)
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License — see [LICENSE](LICENSE). All template source files in this repository are free to learn from, remix, and export into your own Android APKs.
