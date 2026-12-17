@@ -23,11 +23,11 @@
 
 | Capability | **SuperCode IDE (Native Android)** | Heavy Desktop-Port / WebView IDEs |
 | :--- | :--- | :--- |
-| **Base Install Size & Startup** | **36 MB base · ~127 ms cold start** | 200+ MB download (~1 GB unpacked), slow cold boot |
+| **Base Install Size & Startup** | **~50 MB native IDE · ~127 ms cold start** | 200+ MB download (~1 GB unpacked), slow cold boot |
 | **Device Compatibility** | **Android 8.0+ · 64-bit & 32-bit** (runs smoothly on budget phones) | Often Android 13+ & 64-bit ARM only |
 | **1-Tap Offline APK Export** | **5 Engines (Python · Kotlin · C++ NDK · Java 17 · HTML5)** | Not supported |
 | **Native 120 FPS 3D / GPU Graphics** | **5-Language GPU 3D Stage (9 built-in demos)** | Terminal-only / no native GPU stage |
-| **BYOK AI Coding Copilot** | **Direct BYOK: Gemini Free Tier · DeepSeek · OpenAI · Claude · OpenRouter · Local Ollama** | Varies / extension setup required |
+| **Private BYOK & Local Offline AI** | **On-Device Offline AI + Direct BYOK (Gemini · DeepSeek · OpenAI · Claude · OpenRouter · Local Ollama) + Red-Green Diff** | Varies / extension setup required |
 | **1 GB+ Large Log / CSV Files** | **120Hz Disk Pagination (42 MB flat heap · 34 encodings)** | WebView OOM freezes on >30 MB files |
 | **Native UI Languages** | **32 Languages** (incl. Hindi, Indonesian, Arabic, Vietnamese, Bengali, Portuguese, Russian, Japanese, Korean) | Typically 10–13 languages |
 
@@ -39,6 +39,8 @@
 | :--- | :--- | :--- |
 | [**`09-3d-stage-5-languages/`**](09-3d-stage-5-languages/) | **Python · Kotlin · C++ · Java · WebGL2** | **9 real 120 FPS GPU 3D Stage demos** (4D Tesseract, Raymarchers, OpenGL ES 3.0, Coroutine Galaxy, Synthwave WebGL2) — all exportable to APK! |
 | [**`10-offline-apk-5-engines/`**](10-offline-apk-5-engines/) | **5-Engine APK Hub** | **5 starter apps** ready for 1-Tap Offline Signed APK Export (touch HTML5 arcade game, Python 3.11, Kotlin 2.2, C++20 NDK, Java 17) |
+| [**`11-python-turtle-and-shaders/`**](11-python-turtle-and-shaders/) | **Python Fractal & GLSL ES 300** | 50,000-segment Dragon Curve & Koch Snowflake (`turtle`) + 34-line interactive GLSL ES 300 Raymarch Plasma shader |
+| [**`12-native-android-ui-apk/`**](12-native-android-ui-apk/) | **Java 17 Native Android UI** | Complete zero-dependency Material-style Scientific Calculator (`ScientificCalcActivity.java`) exporting to a `~45 KB` signed APK |
 | [`01-python-offline/`](01-python-offline/) | **Python 3.11 / 3.12** | Offline environment check, `.whl` PIP pack verification, pure-Python & NumPy/Pandas analytics |
 | [`02-large-file-benchmark/`](02-large-file-benchmark/) | **GB Large Files** | Generates 10 MB – 1 GB structured logs with seeded regex targets to test 120Hz disk pagination |
 | [`03-c17-and-cpp20/`](03-c17-and-cpp20/) | **GNU C17 & C++20** | Lock-free ring buffer (`c17_pointer_ringbuffer.c`) & modern C++20 STL (`cpp20_stl_algorithms.cpp`) |
@@ -52,7 +54,7 @@
 
 ## Quick Start in 30 Seconds (Works in Airplane Mode)
 
-1. Install **[Code Editor: SuperCode IDE on Google Play](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)** (36 MB base · Android 8.0+).
+1. Install **[Code Editor: SuperCode IDE on Google Play](https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor)** (`~50 MB` · `v1.56.02` · Android 8.0+, Chromebook & Samsung DeX).
 2. Clone this repo directly inside SuperCode's built-in **Visual Git Client**:
    ```text
    https://github.com/supercode-ide/supercode-android-examples.git
@@ -64,9 +66,14 @@
 
 ## Official Guides & Community Links (32 Languages)
 
-- **Official Website & 32-Language Docs**: https://supercodeide.app/
+- **Official Website & Complete User Guide (32 Languages)**: https://supercodeide.app/ · https://supercodeide.app/guide/
+- **120 FPS Native 3D Stage & OpenGL ES 3.0 IDE**: https://supercodeide.app/3d-stage-android-ide.html
+- **5-Engine Offline APK Builder (Python / Kotlin / Java / C++ / HTML5)**: https://supercodeide.app/build-apk-on-phone-offline.html
+- **Private BYOK & On-Device Local AI Coding Assistant**: https://supercodeide.app/ai-code-editor-android-byok.html
 - **Smart Code Editor (Offline WASM AST + 70+ Languages)**: https://supercodeide.app/code-editor.html
-- **Python Offline IDE & PIP Manager**: https://supercodeide.app/python-ide.html
+- **Python Offline IDE & `.whl` Guide**: https://supercodeide.app/python-ide.html · https://supercodeide.app/articles/android-offline-python-312-whl-guide.html
+- **Kotlin 2.2, C++20 & Java 17 Offline Compilers**: https://supercodeide.app/kotlin-coding-app-compiler-android.html · https://supercodeide.app/cpp-ide.html · https://supercodeide.app/java-ide.html
+- **Code on Chromebook (No Linux) & Samsung DeX**: https://supercodeide.app/code-on-chromebook-without-linux.html · https://supercodeide.app/samsung-dex-tablet-ide.html
 - **GB Large File Editor Whitepaper**: https://supercodeide.app/articles/open-1gb-log-files-android-without-oom.html
 - **Visual Git Client & SFTP/FTPS Remote Workspace**: https://supercodeide.app/git-client.html · https://supercodeide.app/sftp-client.html
 - **YouTube Official 1080p60 Demo**: https://www.youtube.com/watch?v=oGt1NW4SQKQ
